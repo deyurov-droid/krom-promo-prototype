@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Прототипы промо-страниц КРОМ</title>
+  <link rel="stylesheet" href="automat-promo/fonts.css">
+  <style>
+    :root {
+      --bg: #414141;
+      --surface: #ffffff;
+      --ink: #1f2226;
+      --muted: #5c636c;
+      --accent: #e95753;
+      --accent-hover: #d84743;
+      --border: rgba(31, 34, 38, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+    }
+    .wrap {
+      width: min(920px, 100%);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .brand img {
+      height: 24px;
+      width: auto;
+      display: block;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(26px, 3.6vw, 38px);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      margin: 10px 0 28px;
+      color: #cfd3d8;
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: 58ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 4px;
+      padding: 24px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      text-decoration: none;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 21px;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+    .card p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      padding: 0 18px;
+      border-radius: 4px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      align-self: flex-start;
+    }
+    .card:hover .cta {
+      background: var(--accent-hover);
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="brand"><img src="automat-promo/assets/krom-logo-light.svg" alt="KROM"></span>
+    <h1>Прототипы промо-страниц КРОМ</h1>
+    <p class="lead">Две интерактивные промо-посадки для демонстрации подачи флагманского станка и расходников.</p>
+    <div class="grid">
+      <a class="card" href="./automat-promo/">
+        <div>
+          <span class="tag">Флагман · станок</span>
+          <h2>KROM AUTOMAT 2.0 MAX</h2>
+          <p>Витринный старт, осмотр 360°, путь заготовки через 6 узлов, сравнение RAUND «До/После», версии линейки и калькулятор окупаемости.</p>
+        </div>
+        <span class="cta">Открыть прототип →</span>
+      </a>
+      <a class="card" href="./saws-promo/saws-promo.html">
+        <div>
+          <span class="tag">Расходники · 4 серии</span>
+          <h2>Дисковые пилы КРОМ</h2>
+          <p>Постоянное вращение диска, пошаговый подбор пары основной и подрезной пилы по пропилу, схема устройства диска и сравнение реза.</p>
+        </div>
+        <span class="cta">Открыть прототип →</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

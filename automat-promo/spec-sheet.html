@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="ru">
+<head><meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лист технолога: KROM AUTOMAT 2.0 MAX</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23414141'/%3E%3Cpath d='M8 8h5v7l7-7h5l-7 8 7 8h-5l-7-7v7H8V8z' fill='%23ffffff'/%3E%3Crect x='6' y='26' width='20' height='3' fill='%23e95753'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts.css">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm 13mm;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #1f2328;
+      font-family: "Montserrat", sans-serif;
+      font-size: 12px;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .sheet-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 24px;
+      background: #414141;
+      color: #ffffff;
+    }
+
+    .sheet-toolbar-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .sheet-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: transparent;
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .sheet-btn--primary {
+      background: #e95753;
+      border-color: #e95753;
+    }
+
+    @media print {
+      .sheet-toolbar {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: none !important;
+      }
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 20px auto;
+      padding: 20px 24px;
+      background: #ffffff;
+      border: 1px solid #dce2e8;
+      border-radius: 4px;
+    }
+
+    .doc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #1f2328;
+    }
+
+    .doc-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .doc-logo {
+      background: #414141;
+      padding: 6px 10px;
+      border-radius: 4px;
+      display: inline-flex;
+    }
+
+    .doc-logo img {
+      height: 18px;
+      width: auto;
+      display: block;
+    }
+
+    .doc-kicker {
+      font-size: 10px;
+      font-weight: 600;
+      color: #646b75;
+      margin: 0 0 2px;
+    }
+
+    .doc-title {
+      font-family: "Venus Rising", "Montserrat", sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      margin: 0;
+      letter-spacing: 0.02em;
+      color: #1f2328;
+    }
+
+    .doc-meta {
+      text-align: right;
+      font-size: 11px;
+      color: #414141;
+    }
+
+    .doc-meta strong {
+      display: block;
+      font-size: 15px;
+      color: #1f2328;
+    }
+
+    .doc-meta span {
+      color: #646b75;
+    }
+
+    .hero-band {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      margin-top: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #dce2e8;
+    }
+
+    .photo-box {
+      border: 1px solid #dce2e8;
+      border-radius: 4px;
+      background: #ffffff;
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .photo-box img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: contain;
+      display: block;
+    }
+
+    .photo-caption {
+      font-size: 10px;
+      color: #646b75;
+      margin-top: 4px;
+      text-align: center;
+    }
+
+    .summary-box {
+      background: #f4f6f8;
+      border: 1px solid #dce2e8;
+      border-radius: 4px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .summary-box h2 {
+      font-size: 12px;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+
+    .key-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .metric {
+      background: #ffffff;
+      border: 1px solid #dce2e8;
+      border-radius: 4px;
+      padding: 7px 8px;
+    }
+
+    .metric small {
+      display: block;
+      font-size: 10px;
+      color: #646b75;
+      margin-bottom: 2px;
+    }
+
+    .metric strong {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1f2328;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      margin: 14px 0 8px;
+      padding-left: 8px;
+      border-left: 3px solid #e95753;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+    }
+
+    th, td {
+      border: 1px solid #dce2e8;
+      padding: 5px 7px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f4f6f8;
+      font-weight: 600;
+      color: #1f2328;
+      width: 48%;
+    }
+
+    .nodes-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border: 1px solid #dce2e8;
+      border-radius: 4px;
+    }
+
+    .nodes-list li {
+      padding: 6px 8px;
+      border-bottom: 1px solid #dce2e8;
+      font-size: 11px;
+    }
+
+    .nodes-list li:last-child {
+      border-bottom: none;
+    }
+
+    .nodes-list strong {
+      color: #1f2328;
+    }
+
+    .prep-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .prep-card {
+      border: 1px solid #dce2e8;
+      background: #f4f6f8;
+      border-radius: 4px;
+      padding: 8px;
+      font-size: 10.5px;
+    }
+
+    .prep-card strong {
+      display: block;
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+
+    .doc-footer {
+      margin-top: 14px;
+      padding-top: 8px;
+      border-top: 1px solid #dce2e8;
+      display: flex;
+      justify-content: space-between;
+      font-size: 10px;
+      color: #646b75;
+    }
+
+    .prep-section {
+      break-before: page;
+      page-break-before: always;
+    }
+
+    .prep-card, tr, .photo-box, .summary-box {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .mini-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .mini-gallery .photo-box img {
+      max-height: 170px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet-toolbar">
+    <span>Лист технолога · KROM AUTOMAT 2.0 MAX</span>
+    <div class="sheet-toolbar-actions">
+      <a class="sheet-btn" href="index.html">Вернуться на промо-страницу</a>
+      <button class="sheet-btn sheet-btn--primary" type="button" onclick="window.print()">Печать / Сохранить в PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header class="doc-head">
+      <div class="doc-brand">
+        <div class="doc-logo"><img src="assets/krom-logo-light.svg" alt="KROM"></div>
+        <div>
+          <p class="doc-kicker">Инженерный лист технолога</p>
+          <h1 class="doc-title">KROM AUTOMAT 2.0 MAX</h1>
+        </div>
+      </div>
+      <div class="doc-meta">
+        <strong>1 060 000 ₽</strong>
+        <span>Предзаказ: аванс 20%, скидка 3%</span><br>
+        <span>8 (800) 500-59-20 · krom-stanki.ru</span>
+      </div>
+    </header>
+
+    <section class="hero-band">
+      <div class="photo-box">
+        <img src="assets/automat-max/hero-06.jpg" alt="KROM AUTOMAT 2.0 MAX открытый фасад">
+        <div class="photo-caption">Прямой фронтальный вид линии обработки слева направо</div>
+      </div>
+      <div class="summary-box">
+        <div>
+          <h2>Назначение и ключевые режимы</h2>
+          <p style="margin:0;color:#414141;font-size:11px;">Автоматический проходной кромкооблицовочный станок с прифуговкой PCD, съёмной тефлоновой клеевой ванной, двухмоторной торцовкой HIWIN и системой обкатки углов RAUND.</p>
+        </div>
+        <div class="key-metrics">
+          <div class="metric"><small>Скорость подачи</small><strong>8 / 12 / 16 м/мин</strong></div>
+          <div class="metric"><small>Толщина детали</small><strong>10–45 мм</strong></div>
+          <div class="metric"><small>Толщина кромки</small><strong>0,3–2 мм</strong></div>
+          <div class="metric"><small>Габариты в сборе</small><strong>4190×950×1490 мм</strong></div>
+          <div class="metric"><small>Масса нетто / брутто</small><strong>1006 / 1082 кг</strong></div>
+          <div class="metric"><small>Питание / воздух</small><strong>380 В, 8,5 кВт / 6 бар</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2 class="section-title">Технические характеристики (по ТЗ)</h2>
+        <table>
+          <tr><th>Габариты в сборе (Д×Ш×В)</th><td>4190 × 950 × 1490 мм</td></tr>
+          <tr><th>С выдвинутым рольгангом</th><td>4190 × 1420 × 1490 мм</td></tr>
+          <tr><th>Габариты в упаковке</th><td>3845 × 1310 × 580 мм</td></tr>
+          <tr><th>Масса станка / в упаковке</th><td>1006 кг / 1082 кг</td></tr>
+          <tr><th>Напряжение и мощность</th><td>380 В · 8,5 кВт</td></tr>
+          <tr><th>Рабочее давление воздуха</th><td>6 бар · ~900 л/мин</td></tr>
+          <tr><th>Скорость подачи заготовки</th><td>8 / 12 / 16 м/мин</td></tr>
+          <tr><th>Толщина детали</th><td>10–45 мм</td></tr>
+          <tr><th>Мин. размер детали</th><td>100 × 50 мм</td></tr>
+          <tr><th>Толщина кромки</th><td>0,3–2 мм</td></tr>
+          <tr><th>Диаметр стола для бобины</th><td>620 мм</td></tr>
+          <tr><th>Панель управления</th><td>Тачскрин DELTA 10" (ПО KROM, RU)</td></tr>
+          <tr><th>Гарантия</th><td>1 год</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2 class="section-title">6 узлов обработки в линию</h2>
+        <ol class="nodes-list">
+          <li><strong>01. Прифуговка и разделительная жидкость:</strong> алмазные фрезы PCD (80×20×H50) снимают ступеньку подреза и микросколы ламинации, жидкость защищает пласть от прилипания клея.</li>
+          <li><strong>02. ИК-подогрев и съёмная клеевая ванна:</strong> прогрев торца перед склейкой, тефлоновая ванна для быстрой смены цвета клея, пневматическая пресс-группа.</li>
+          <li><strong>03. Двухмоторная торцовка HIWIN:</strong> два независимых двигателя на линейных направляющих HIWIN с системой автосмазки.</li>
+          <li><strong>04. Фрезеровка Z6 и обкатка углов RAUND:</strong> 6-зубые фрезы R2 и обкатка передних/задних углов кромки с отдельным ресивером.</li>
+          <li><strong>05. Радиусная циклёвка R2:</strong> снятие микроволны после фрезеровки и отвод стружки в буферный бункер.</li>
+          <li><strong>06. Очистительная жидкость и полировка:</strong> удаление следов разделителя и клея, финишная полировка кругами D150/48×25 мм.</li>
+        </ol>
+      </section>
+    </div>
+
+    <section class="prep-section">
+      <h2 class="section-title">Памятка подготовки цеха к пусконаладке</h2>
+      <div class="prep-grid">
+        <div class="prep-card">
+          <strong>1. Разгрузка и такелаж</strong>
+          Деревянный ящик 3845×1310×580 мм, масса брутто 1082 кг. Нужен погрузчик или рохля с удлинёнными вилами и проём не менее 1400 мм.
+        </div>
+        <div class="prep-card">
+          <strong>2. Площадка в цеху</strong>
+          Учитывайте выдвинутый рольганг: 4190×1420×1490 мм плюс зоны подачи и приёма длинных щитов. Пол ровный, бетонный.
+        </div>
+        <div class="prep-card">
+          <strong>3. Электрика</strong>
+          Трёхфазная линия 380 В, мощность 8,5 кВт, отдельный автомат и заземление.
+        </div>
+        <div class="prep-card">
+          <strong>4. Пневмолиния</strong>
+          Давление 6 бар, расход ~900 л/мин. Рекомендация: винтовой компрессор VK-15PA (1600 л/мин, 300 л) или VK-10GA (1100 л/мин, 180 л) с осушителем.
+        </div>
+        <div class="prep-card">
+          <strong>5. Аспирация</strong>
+          Установка от 4 кВт (рекомендуется MF 2, 380 В, 5,5 кВт) и гофрошланг для узлов прифуговки, фрезеровки и циклёвки.
+        </div>
+        <div class="prep-card">
+          <strong>6. Стартовый запас ТО</strong>
+          Среднетемпературный клей (от 450 ₽/кг), разделительная и очистительная жидкости, комплект пил 104/30T-BC (2 800 ₽), цикли R2 (900 ₽).
+        </div>
+      </div>
+
+      <div class="mini-gallery">
+        <div class="photo-box">
+          <img src="assets/automat-max/construction-01.jpg" alt="Транспортный ящик KROM AUTOMAT 2.0 MAX">
+          <div class="photo-caption">Поставка в деревянном ящике 3845×1310×580 мм (1082 кг)</div>
+        </div>
+        <div class="photo-box">
+          <img src="assets/automat-max/construction-02.jpg" alt="Тачскрин DELTA 10 дюймов">
+          <div class="photo-caption">Тачскрин DELTA 10" с русскоязычным ПО KROM</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Оснастка, расходники и запчасти к заказу (по ТЗ)</h2>
+      <table>
+        <tr><th>Фрезы прифуговки PCD 80×20×H50 (R+L)</th><td>36 200 ₽ (справочно)</td></tr>
+        <tr><th>Комплект пил торцовки (R+L) 104/30T-BC</th><td>2 800 ₽ (справочно)</td></tr>
+        <tr><th>Фрезы фрезерного узла Z6 / R2</th><td>9 900 ₽ (справочно)</td></tr>
+        <tr><th>Радиусная цикля R2 / полировальный круг D150/48×25</th><td>900 ₽ / 1 350 ₽ (справочно)</td></tr>
+        <tr><th>Клей среднетемпературный прозрачный, 20 кг</th><td>от 450 ₽/кг</td></tr>
+        <tr><th>Штатные запчасти в наличии</th><td>Подошва конвейерной ленты, ролик верхней траверсы, ролик подающий D26×H60 мм, нож гильотины</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2 class="section-title">Сравнение серии KROM AUTOMAT 2.0</h2>
+      <table>
+        <tr>
+          <th>Модель</th>
+          <td><strong>AUTOMAT 2.0</strong> (640 000 ₽)</td>
+          <td><strong>AUTOMAT 2.0 PLUS</strong> (880 000 ₽)</td>
+          <td><strong>AUTOMAT 2.0 MAX</strong> (1 060 000 ₽)</td>
+        </tr>
+        <tr>
+          <th>Прифуговка и жидкости</th>
+          <td>Нет</td>
+          <td>Да (съёмная ванна + ИК)</td>
+          <td>Да (съёмная ванна + ИК)</td>
+        </tr>
+        <tr>
+          <th>Обкатка углов RAUND</th>
+          <td>Нет</td>
+          <td>Нет</td>
+          <td>Да (отдельный ресивер)</td>
+        </tr>
+        <tr>
+          <th>Фрезеровка / торцовка</th>
+          <td>R2 / двухмоторная</td>
+          <td>R2 / двухмоторная</td>
+          <td>Z6 (R2) / HIWIN + автосмазка</td>
+        </tr>
+        <tr>
+          <th>Габариты / масса</th>
+          <td>3340×950×1490 мм · 731 кг</td>
+          <td>3450×780×1420 мм · 872 кг</td>
+          <td>4190×950×1490 мм · 1006 кг</td>
+        </tr>
+      </table>
+    </section>
+
+    <footer class="doc-footer">
+      <span>КРОМ · Оборудование и оснастка для мебельного производства</span>
+      <span>Сверено по ТЗ и прайсу на 02.12.2026 · 8 (800) 500-59-20</span>
+    </footer>
+  </main>
+</body>
+</html>

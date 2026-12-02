@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="ru">
+<head><meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KROM AUTOMAT 2.0 MAX — кромка и углы за один проход</title>
+  <meta name="description" content="Промо-страница кромкооблицовочного станка KROM AUTOMAT 2.0 MAX: прифуговка PCD, съемная клеевая ванна, торцовка HIWIN и обкатка углов RAUND.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23414141'/%3E%3Cpath d='M8 8h5v7l7-7h5l-7 8 7 8h-5l-7-7v7H8V8z' fill='%23ffffff'/%3E%3Crect x='6' y='26' width='20' height='3' fill='%23e95753'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="KROM — к началу страницы">
+        <img class="brand__logo" src="assets/krom-logo-light.svg" alt="KROM" width="110" height="24">
+      </a>
+
+      <nav class="header-nav" aria-label="Разделы страницы">
+        <a href="#journey">Путь детали</a>
+        <a href="#highlights">Преимущества MAX</a>
+        <a href="#lineup">Версии</a>
+        <a href="#tco">Окупаемость</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:88005005920">8 (800) 500-59-20</a>
+        <a class="btn btn--ghost-dark btn--sm header-card-btn" href="https://krom.devbitrix.atwinta.site/catalog/kromkooblitsovochnye-avtomaticheskie-stanki/product/krom-automat-2-0-max-new-2026-/" target="_blank" rel="noopener">Карточка товара ↗</a>
+        <button class="btn btn--primary btn--sm" type="button" data-open-modal="header">Запросить КП</button>
+        <button
+          class="menu-toggle"
+          type="button"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >Меню</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer__inner">
+        <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+          <a href="#journey">Путь детали (6 узлов)</a>
+          <a href="#highlights">Преимущества MAX</a>
+          <a href="#lineup">Версии 2.0 / PLUS / MAX</a>
+          <a href="#tco">Окупаемость цеха</a>
+          <a href="#cta">Лист технолога и запрос КП</a>
+        </nav>
+        <div class="mobile-drawer__links">
+          <a href="tel:88005005920">8 (800) 500-59-20 · Пн–пт, 05:00–18:00 МСК</a>
+          <a href="https://krom.devbitrix.atwinta.site/catalog/kromkooblitsovochnye-avtomaticheskie-stanki/product/krom-automat-2-0-max-new-2026-/" target="_blank" rel="noopener">Карточка товара на сайте КРОМ ↗</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ЭКРАН 1: МОНУМЕНТАЛЬНЫЙ HERO-СТЕЙДЖ -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title" data-hero-stagger>Кромка и углы за один проход</h1>
+          <p class="hero__lead" data-hero-stagger>Прифуговка PCD, съемная клеевая ванна и обкатка углов RAUND: щит выходит со станка с обработанной кромкой и скругленными углами без ручной доводки.</p>
+        </div>
+
+        <figure class="hero__stage">
+          <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+          <div
+            class="hero__turntable"
+            id="heroTurntable"
+            role="region"
+            aria-label="Интерактивный осмотр станка 360 градусов"
+            tabindex="0"
+            data-frame="0"
+          >
+            <div class="hero__tilt" id="heroTilt">
+              <div class="hero__machine-stack" id="heroMachineStack">
+                <img
+                  class="hero__machine"
+                  id="heroMachine"
+                  src="assets/automat-max/orbit-01.png"
+                  alt="Автоматический кромкооблицовочный станок KROM AUTOMAT 2.0 MAX"
+                  width="1160"
+                  height="607"
+                  draggable="false"
+                >
+              </div>
+            </div>
+          </div>
+          <div class="hero__shadow" id="heroShadow" aria-hidden="true"></div>
+          <div class="hero-controls" id="heroControls">
+            <div class="hero-controls__presets" role="group" aria-label="Ракурсы станка">
+              <button class="hero-ctrl-btn is-active" type="button" data-orbit-preset="0">Фасад</button>
+              <button class="hero-ctrl-btn" type="button" data-orbit-preset="4">Внутри узлы</button>
+              <button class="hero-ctrl-btn hero-ctrl-btn--icon" type="button" id="heroOrbitToggle" aria-pressed="false">
+                <svg class="btn-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M13.5 8a5.5 5.5 0 1 1-1.35-3.6"/><path d="M13.5 2.5v2.7h-2.7"/>
+                </svg>
+                <span>360°</span>
+              </button>
+            </div>
+            <div class="hero-controls__meta">
+              <span class="hero-hint" id="heroHint">
+                <span>Потяните станок</span>
+                <svg class="btn-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M2.5 8h11M5 5.5 2.5 8 5 10.5M11 5.5 13.5 8 11 10.5"/>
+                </svg>
+              </span>
+              <span class="hero-angle" id="heroAngleReadout">0°</span>
+            </div>
+          </div>
+        </figure>
+
+        <div class="hero__bottom" data-hero-stagger>
+          <dl class="hero__metrics">
+            <div>
+              <dt>до 16 м/мин</dt>
+              <dd>скорость подачи</dd>
+            </div>
+            <div>
+              <dt>6 узлов</dt>
+              <dd>в одной линии</dd>
+            </div>
+            <div>
+              <dt>от 1 060 000 ₽</dt>
+              <dd>предзаказ и лизинг</dd>
+            </div>
+          </dl>
+
+          <div class="hero__actions">
+            <button class="btn btn--primary" type="button" data-open-modal="hero">Получить расчет под цех</button>
+            <a class="link-arrow" href="https://krom.devbitrix.atwinta.site/catalog/kromkooblitsovochnye-avtomaticheskie-stanki/product/krom-automat-2-0-max-new-2026-/" target="_blank" rel="noopener">
+              <span>Карточка товара и все ТХ</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <button class="hero-showcase-cue" type="button" id="heroShowcaseCue">
+          <svg class="btn-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M13.5 8a5.5 5.5 0 1 1-1.35-3.6"/><path d="M13.5 2.5v2.7h-2.7"/>
+          </svg>
+          <span>Осмотреть 360° и характеристики</span>
+          <svg class="btn-svg hero-showcase-cue__arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 3.5v9M4.5 9 8 12.5 11.5 9"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 2: PINNED SCROLLYTELLING «ОДИН ПРОХОД. ШЕСТЬ ОПЕРАЦИЙ.» -->
+    <section class="journey" id="journey" aria-labelledby="journeyTitle">
+      <div class="journey__stage-wrap" id="journeyPin">
+        <div class="container journey__inner">
+          <header class="section-head journey-head">
+            <div>
+              <h2 class="section-title" id="journeyTitle">Шесть узлов в одной линии</h2>
+              <p class="section-lead">Заготовка заходит слева и выходит справа с готовым радиусом R2. Запустите проход, выберите узел или прокрутите экран.</p>
+            </div>
+            <button class="btn btn--secondary btn--sm journey-play-btn" type="button" id="journeyPlayBtn" aria-pressed="false">
+              <svg class="btn-svg btn-svg--play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.2 3.2a.6.6 0 0 1 .9-.52l7.5 4.8a.6.6 0 0 1 0 1.04l-7.5 4.8a.6.6 0 0 1-.9-.52V3.2Z"/></svg>
+              <svg class="btn-svg btn-svg--pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><rect x="3.5" y="3" width="3" height="10" rx="0.8"/><rect x="9.5" y="3" width="3" height="10" rx="0.8"/></svg>
+              <span id="journeyPlayText">Запустить проход (16 м/мин)</span>
+            </button>
+          </header>
+
+          <div class="journey-panorama" id="journeyPanorama">
+            <div class="journey-machine-frame">
+              <div class="journey-machine-canvas">
+                <img
+                  class="journey-machine-base"
+                  src="assets/automat-max/hero-06-cutout.png"
+                  alt="Схема узлов станка KROM AUTOMAT 2.0 MAX"
+                  width="1680"
+                  height="1120"
+                >
+                <img
+                  class="journey-machine-reveal"
+                  id="journeyRevealImg"
+                  src="assets/automat-max/hero-06-cutout.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="1680"
+                  height="1120"
+                >
+                <div class="journey-track" aria-hidden="true">
+                  <div class="journey-track__fill" id="journeyTrackFill"></div>
+                </div>
+                <div class="journey-board" id="journeyBoard" aria-hidden="true">
+                  <span class="journey-board__edge"></span>
+                </div>
+                <div class="journey-beam" id="journeyBeam" aria-hidden="true">
+                  <span class="journey-beam__speed">16 м/мин</span>
+                </div>
+
+                <button class="node-pin is-active" type="button" data-node="0" style="left:28%;top:46%;" aria-label="Узел 1: Прифуговка PCD">1</button>
+                <button class="node-pin" type="button" data-node="1" style="left:37.5%;top:46%;" aria-label="Узел 2: ИК-подогрев и клеевая ванна">2</button>
+                <button class="node-pin" type="button" data-node="2" style="left:49%;top:43%;" aria-label="Узел 3: Торцовка HIWIN">3</button>
+                <button class="node-pin" type="button" data-node="3" style="left:70.5%;top:45%;" aria-label="Узел 4: Фрезеровка Z6 и RAUND">4</button>
+                <button class="node-pin" type="button" data-node="4" style="left:77.5%;top:46%;" aria-label="Узел 5: Радиусная циклевка R2">5</button>
+                <button class="node-pin" type="button" data-node="5" style="left:84.5%;top:45%;" aria-label="Узел 6: Очистка и полировка">6</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="journey-detail">
+            <div class="journey-macro">
+              <img
+                class="journey-macro__img"
+                id="journeyMacroImg"
+                src="assets/automat-max/construction-05.jpg"
+                alt="Алмазные фрезы прифуговки PCD"
+                width="1680"
+                height="1120"
+              >
+              <span class="journey-macro__tag" id="journeyMacroTag">Узел 01 / 06</span>
+            </div>
+
+            <div class="journey-panel">
+              <div class="edge-sim" id="edgeSim" data-stage="0">
+                <div class="edge-sim__bar">
+                  <span class="edge-sim__kicker">Сечение торца</span>
+                  <span class="edge-sim__label" id="edgeSimLabel">Срез 90° выравнивается алмазной фрезой PCD</span>
+                </div>
+                <svg class="edge-sim__svg" viewBox="16 2 316 54" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="edgeSheenGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.75"/>
+                      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Тело плиты ЛДСП 16 мм (схематичный угол, крупный масштаб) -->
+                  <path class="sim-board" d="M18,12 L252,12 L252,48 L18,48 Z" fill="#4f545c"/>
+                  <line x1="18" y1="12" x2="252" y2="12" stroke="#858c96" stroke-width="2"/>
+                  <line x1="18" y1="48" x2="252" y2="48" stroke="#858c96" stroke-width="2"/>
+                  <!-- Стадия 0: Неровный скол после раскроя + проход алмазной фрезы -->
+                  <g class="sim-group sim-group--0">
+                    <path class="sim-jagged" d="M252,12 L259,18 L253,25 L260,32 L253,39 L258,48" fill="none" stroke="#9ea5af" stroke-width="2.2"/>
+                    <circle class="sim-cutter" cx="258" cy="30" r="9" fill="none" stroke="#e95753" stroke-width="2.2" stroke-dasharray="4 3"/>
+                    <circle class="sim-chip" cx="276" cy="19" r="2.2" fill="#cfd3d8"/>
+                    <circle class="sim-chip sim-chip--2" cx="283" cy="36" r="1.8" fill="#cfd3d8"/>
+                  </g>
+                  <!-- Стадия 1: ИК-подогрев + клеевая лента ПВХ 2 мм -->
+                  <g class="sim-group sim-group--1">
+                    <line class="sim-ir" x1="255" y1="10" x2="255" y2="50" stroke="#e95753" stroke-width="4.5"/>
+                    <rect class="sim-band" x="268" y="9" width="10" height="42" rx="1" fill="#e95753"/>
+                  </g>
+                  <!-- Стадия 2: Торцовка свесов HIWIN -->
+                  <g class="sim-group sim-group--2">
+                    <rect x="252" y="12" width="10" height="36" fill="#d0d4da"/>
+                    <rect class="sim-overhang" x="252" y="4" width="10" height="8" fill="#e95753"/>
+                    <rect class="sim-overhang" x="252" y="48" width="10" height="8" fill="#e95753"/>
+                    <line class="sim-trim-cut" x1="244" y1="12" x2="270" y2="12" stroke="#e95753" stroke-width="1.8" stroke-dasharray="3 2"/>
+                    <line class="sim-trim-cut" x1="244" y1="48" x2="270" y2="48" stroke="#e95753" stroke-width="1.8" stroke-dasharray="3 2"/>
+                  </g>
+                  <!-- Стадия 3: Обкатка углов RAUND R2 -->
+                  <g class="sim-group sim-group--3">
+                    <path class="sim-corner-sharp" d="M252,12 L265,12 L265,48 L252,48" fill="none" stroke="#7d848e" stroke-width="1.6" stroke-dasharray="3 2"/>
+                    <path class="sim-corner-round" d="M252,12 L256,12 Q265,12 265,21 L265,39 Q265,48 256,48 L252,48 Z" fill="#d0d4da" stroke="#e95753" stroke-width="2.2"/>
+                    <text x="278" y="34" fill="#ffffff" font-size="12" font-weight="700">R2</text>
+                  </g>
+                  <!-- Стадия 4: Радиусная циклевка -->
+                  <g class="sim-group sim-group--4">
+                    <path d="M252,12 L256,12 Q265,12 265,21 L265,39 Q265,48 256,48 L252,48 Z" fill="#d0d4da"/>
+                    <path class="sim-scrape-arc" d="M254,11 Q267,11 267,22 L267,38 Q267,49 254,49" fill="none" stroke="#e95753" stroke-width="2.2"/>
+                    <path class="sim-curl" d="M270,27 Q280,20 285,29" fill="none" stroke="#cfd3d8" stroke-width="1.8"/>
+                  </g>
+                  <!-- Стадия 5: Полировка до глянца -->
+                  <g class="sim-group sim-group--5">
+                    <path d="M252,12 L256,12 Q265,12 265,21 L265,39 Q265,48 256,48 L252,48 Z" fill="#eceff3"/>
+                    <rect class="sim-sheen" x="246" y="10" width="24" height="40" fill="url(#edgeSheenGrad)"/>
+                    <text x="278" y="34" fill="#ffffff" font-size="11" font-weight="700">R2 · ГОТОВО</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="journey-panel__content" aria-live="polite">
+                <h3 class="journey-panel__title" id="journeyNodeTitle">Прифуговка PCD и разделительная жидкость</h3>
+                <p class="journey-panel__desc" id="journeyNodeDesc">Алмазные фрезы убирают ступеньку подрезной пилы до клея, а жидкость не дает клеевому составу прикипать к пласти.</p>
+              </div>
+
+              <div class="journey-tabs" role="tablist" aria-label="Операции на линии">
+                <button class="journey-tab is-active" type="button" role="tab" aria-selected="true" data-node="0"><span>01</span>Прифуговка</button>
+                <button class="journey-tab" type="button" role="tab" aria-selected="false" data-node="1"><span>02</span>ИК и клей</button>
+                <button class="journey-tab" type="button" role="tab" aria-selected="false" data-node="2"><span>03</span>Торцовка</button>
+                <button class="journey-tab" type="button" role="tab" aria-selected="false" data-node="3"><span>04</span>Z6 и RAUND</button>
+                <button class="journey-tab" type="button" role="tab" aria-selected="false" data-node="4"><span>05</span>Циклевка</button>
+                <button class="journey-tab" type="button" role="tab" aria-selected="false" data-node="5"><span>06</span>Полировка</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 3: ТРИ ПРИЧИНЫ ВЫБРАТЬ MAX (АСИММЕТРИЧНАЯ РЕДАКЦИОННАЯ СЕТКА) -->
+    <section class="highlights" id="highlights" aria-labelledby="highlightsTitle">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title" id="highlightsTitle">Три причины выбрать комплектацию MAX</h2>
+          <p class="section-lead">Макросъемка узлов и систем управления, которые выделяют модификацию MAX в линейке AUTOMAT 2.0.</p>
+        </header>
+
+        <div class="editorial-grid">
+          <article class="feature-hero" data-reveal>
+            <div class="feature-hero__media">
+              <div class="raund-compare" id="raundCompare" data-mode="result" style="--split:52%;">
+                <div class="raund-compare__stage" id="raundStage">
+                  <img
+                    class="raund-compare__img raund-compare__img--after"
+                    src="assets/automat-max/corner-after.png"
+                    alt="Угол детали после обкатки RAUND R2 на KROM AUTOMAT 2.0 MAX"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    draggable="false"
+                  >
+                  <div class="raund-compare__before-wrap">
+                    <img
+                      class="raund-compare__img raund-compare__img--before"
+                      src="assets/automat-max/corner-before.png"
+                      alt="Угол детали без обкатки углов: острый стык кромки"
+                      width="1280"
+                      height="720"
+                      loading="lazy"
+                      draggable="false"
+                    >
+                  </div>
+                  <div class="raund-compare__divider" aria-hidden="true">
+                    <span class="raund-compare__handle">
+                      <svg class="btn-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5.5 4.5 2.5 8l3 3.5M10.5 4.5 13.5 8l-3 3.5"/>
+                      </svg>
+                    </span>
+                  </div>
+                  <span class="raund-compare__badge raund-compare__badge--left">Без RAUND</span>
+                  <span class="raund-compare__badge raund-compare__badge--right">RAUND R2 MAX</span>
+                  <input
+                    class="raund-compare__range"
+                    id="raundRange"
+                    type="range"
+                    min="8"
+                    max="92"
+                    value="52"
+                    aria-label="Сравнение угла детали до и после обкатки RAUND"
+                  >
+                </div>
+                <img
+                  class="raund-compare__unit"
+                  id="raundUnitImg"
+                  src="assets/automat-max/construction-20.jpg"
+                  alt="Узел обкатки углов RAUND и пневматический ресивер"
+                  width="1680"
+                  height="1120"
+                  loading="lazy"
+                  hidden
+                >
+              </div>
+            </div>
+            <div class="feature-hero__body">
+              <h3>Углы RAUND без ручной доводки</h3>
+              <p>Система обкатки углов RAUND с отдельным ресивером закрывает передние и задние торцы кромки прямо в потоке. Деталь после станка не требует подрезки шабером или шлифовки. Профили до и после показаны иллюстративно на схеме кромки ПВХ 2 мм.</p>
+              <div class="media-switch" role="group" aria-label="Режим просмотра блока RAUND">
+                <button class="media-switch__btn is-active" type="button" data-raund-mode="result">Результат на угле</button>
+                <button class="media-switch__btn" type="button" data-raund-mode="unit">Узел RAUND в станке</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-split feature-split--light" data-reveal>
+            <div class="feature-split__media">
+              <img class="parallax-photo" data-parallax-img src="assets/automat-max/construction-14.jpg" alt="Линейные направляющие торцовки HIWIN и манометры давления" width="1680" height="1120" loading="lazy">
+            </div>
+            <div class="feature-split__body">
+              <h3>Торцовка на рельсах HIWIN с автосмазкой</h3>
+              <p>Линейные направляющие HIWIN и централизованная смазка держат точность торцовки на скорости 16 м/мин.</p>
+            </div>
+          </article>
+
+          <article class="feature-split feature-split--dark" data-reveal>
+            <div class="feature-split__media feature-split__media--console">
+              <img src="assets/automat-max/construction-02.jpg" alt="Сенсорная панель DELTA 10 дюймов на русском языке" width="1680" height="1120" loading="lazy">
+            </div>
+            <div class="feature-split__body">
+              <h3>Пульт DELTA 10" на русском</h3>
+              <p>Собственное ПО KROM: оператор меняет режимы обработки и контролирует температуру ванны без переводчика.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 4: ЛЕСТНИЦА ВЕРСИЙ 2.0 → PLUS → MAX -->
+    <section class="lineup" id="lineup" aria-labelledby="lineupTitle">
+      <div class="container">
+        <header class="section-head lineup__head">
+          <div>
+            <h2 class="section-title" id="lineupTitle">Что добавляется при выборе старшей версии</h2>
+            <p class="section-lead">Платформа подачи 8, 12 и 16 м/мин, съемная клеевая ванна и фрезы Z6 есть во всей серии. Переключайте версию, чтобы увидеть разницу.</p>
+          </div>
+
+          <div class="version-switch" role="tablist" aria-label="Модификации KROM AUTOMAT 2.0">
+            <button class="version-btn" type="button" role="tab" aria-selected="false" data-version="base">
+              <span>AUTOMAT 2.0</span>
+              <strong>640 000 ₽</strong>
+            </button>
+            <button class="version-btn" type="button" role="tab" aria-selected="false" data-version="plus">
+              <span>AUTOMAT 2.0 PLUS</span>
+              <strong>880 000 ₽</strong>
+            </button>
+            <button class="version-btn is-active" type="button" role="tab" aria-selected="true" data-version="max">
+              <span>AUTOMAT 2.0 MAX</span>
+              <strong>1 060 000 ₽</strong>
+            </button>
+          </div>
+        </header>
+
+        <div class="lineup-stage">
+          <div class="lineup-visual">
+            <div class="lineup-machine-frame">
+              <div class="lineup-machine-canvas">
+                <img src="assets/automat-max/hero-06-cutout.png" alt="Схема комплектации серии KROM AUTOMAT 2.0" width="1680" height="1120" loading="lazy">
+                <button class="zone-dot" type="button" data-zone="prefug" aria-label="Прифуговка PCD" style="left:28%;top:46%;">
+                  <i></i><b>Прифуговка PCD</b>
+                </button>
+                <button class="zone-dot zone-dot--down" type="button" data-zone="glue" aria-label="ИК-подогрев и клеевая ванна" style="left:37.5%;top:46%;">
+                  <i></i><b>ИК-подогрев + ванна</b>
+                </button>
+                <button class="zone-dot" type="button" data-zone="trim" aria-label="Торцовка HIWIN" style="left:49%;top:43%;">
+                  <i></i><b>Торцовка HIWIN</b>
+                </button>
+                <button class="zone-dot zone-dot--down" type="button" data-zone="raund" aria-label="Обкатка углов RAUND" style="left:70.5%;top:45%;">
+                  <i></i><b>Углы RAUND</b>
+                </button>
+                <button class="zone-dot" type="button" data-zone="scrape" aria-label="Циклевка R2" style="left:77.5%;top:46%;">
+                  <i></i><b>Циклевка R2</b>
+                </button>
+                <button class="zone-dot zone-dot--right" type="button" data-zone="polish" aria-label="Жидкости и полировка" style="left:84.5%;top:45%;">
+                  <i></i><b>Жидкости + полировка</b>
+                </button>
+              </div>
+            </div>
+            <div class="lineup-legend" id="lineupLegend">
+              <span><i class="dot-new"></i>Добавляется в этой версии</span>
+              <span><i class="dot-on"></i>Есть в базовой серии</span>
+              <span><i class="dot-off"></i>Нет в этой версии</span>
+            </div>
+          </div>
+
+          <div class="lineup-info" aria-live="polite">
+            <div class="lineup-info__top">
+              <span class="lineup-info__name" id="verName">KROM AUTOMAT 2.0 MAX</span>
+              <span class="lineup-info__price" id="verPrice">1 060 000 ₽</span>
+            </div>
+            <p class="lineup-info__summary" id="verSummary">Флагман линейки: добавляет обкатку углов RAUND, линейные направляющие торцовки HIWIN с автосмазкой и станину 4190 мм.</p>
+
+            <ul class="lineup-deltas" id="verDeltas">
+              <li>Система обкатки углов RAUND с отдельным ресивером</li>
+              <li>Двухмоторная торцовка на рельсах HIWIN с автосмазкой</li>
+              <li>Все узлы PLUS (прифуговка PCD, ИК-подогрев, жидкости) и базы (Z6, съемная ванна)</li>
+            </ul>
+
+            <dl class="lineup-specs">
+              <div>
+                <dt>Мощность</dt>
+                <dd id="verPower">8,5 кВт · 380 В</dd>
+              </div>
+              <div>
+                <dt>Габариты (Д×Ш×В)</dt>
+                <dd id="verDims">4190 × 950 × 1490 мм</dd>
+              </div>
+              <div>
+                <dt>Масса</dt>
+                <dd id="verWeight">1006 кг</dd>
+              </div>
+            </dl>
+
+            <div class="lineup-actions">
+              <button class="btn btn--primary" type="button" id="verModalBtn" data-open-modal="lineup">Запросить КП на эту версию</button>
+              <a class="link-subtle" id="verCardLink" href="https://krom.devbitrix.atwinta.site/catalog/kromkooblitsovochnye-avtomaticheskie-stanki/product/krom-automat-2-0-max-new-2026-/" target="_blank" rel="noopener">Смотреть полные ТХ в карточке ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 5: ОКУПАЕМОСТЬ В ОДИН ПОЛЗУНОК -->
+    <section class="tco" id="tco" aria-labelledby="tcoTitle">
+      <div class="container">
+        <header class="section-head">
+          <h2 class="section-title" id="tcoTitle">Сколько стоит метр кромки на своем станке</h2>
+          <p class="section-lead">Сдвиньте ползунок под дневной объем цеха и сравните полную себестоимость метра с заказом кромкования на стороне.</p>
+        </header>
+
+        <div class="tco-grid">
+          <div class="tco-controls">
+            <div class="tco-slider-head">
+              <label for="tcoMeters">Метров кромки в смену</label>
+              <strong id="tcoMetersValue">700&nbsp;м</strong>
+            </div>
+            <input class="tco-range" id="tcoMeters" type="range" min="200" max="2500" step="50" value="700">
+            <div class="tco-range-scale">
+              <span>200&nbsp;м</span>
+              <span>1 350&nbsp;м</span>
+              <span>2 500&nbsp;м</span>
+            </div>
+
+            <div class="tco-row-2">
+              <div class="tco-field">
+                <label for="tcoOutsource">Кромкование на стороне (услуга), ₽/м</label>
+                <input id="tcoOutsource" type="number" min="10" max="150" step="1" value="25">
+              </div>
+              <div class="tco-field">
+                <label for="tcoModel">Модель для расчета</label>
+                <select id="tcoModel">
+                  <option value="max" selected>AUTOMAT 2.0 MAX (1 060 000 ₽)</option>
+                  <option value="plus">AUTOMAT 2.0 PLUS (880 000 ₽)</option>
+                  <option value="base">AUTOMAT 2.0 (640 000 ₽)</option>
+                </select>
+              </div>
+            </div>
+
+            <details class="tco-advanced">
+              <summary>Уточнить под мой цех (смены, обвязка, оператор)</summary>
+              <div class="tco-advanced__body">
+                <label class="tco-field">
+                  <span>Смен в месяц</span>
+                  <input id="tcoShifts" type="number" min="5" max="30" step="1" value="21">
+                </label>
+                <label class="tco-field">
+                  <span>Компрессор, аспирация и ПНР, ₽</span>
+                  <input id="tcoSetup" type="number" min="0" max="1500000" step="10000" value="180000">
+                </label>
+                <label class="tco-field">
+                  <span>ФОТ оператора с налогами, ₽/мес</span>
+                  <input id="tcoOperator" type="number" min="30000" max="250000" step="5000" value="78000">
+                </label>
+              </div>
+            </details>
+
+            <p class="tco-note">В расчет заложены ориентиры на клей, жидкости, ТО, электроэнергию, ФОТ и базовые 180 000 ₽ на обвязку/ПНР (можно изменить или обнулить выше). Точные цифры откалибруем с технологом KROM.</p>
+          </div>
+
+          <div class="tco-results">
+            <div class="tco-kpis">
+              <div class="tco-kpi tco-kpi--accent">
+                <span>Полная себестоимость 1 м</span>
+                <strong id="kpiMeter">9,19 ₽</strong>
+              </div>
+              <div class="tco-kpi">
+                <span>Денежная экономия в мес.</span>
+                <strong id="kpiSaving">253 095 ₽</strong>
+              </div>
+              <div class="tco-kpi">
+                <span>Простая окупаемость</span>
+                <strong id="kpiPayback">4,9 мес.</strong>
+              </div>
+            </div>
+
+            <div class="tco-meta">
+              <span>Годовой объем: <strong id="kpiVolume">176 400 м</strong></span>
+              <span>Модель и вложения: <strong id="kpiCapex">MAX · 1 240 000 ₽</strong></span>
+            </div>
+
+            <button class="btn btn--primary" type="button" data-open-modal="tco">Передать расчет инженеру</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 6: ФИНАЛЬНЫЙ ВЫХОД + КАРТОЧКА + ЛИСТ ТЕХНОЛОГА -->
+    <section class="final-cta" id="cta" aria-labelledby="ctaTitle">
+      <div class="container final-cta__grid">
+        <div class="final-cta__form-col">
+          <h2 class="final-cta__title" id="ctaTitle">Рассчитаем комплект и окупаемость под ваш цех</h2>
+          <p class="final-cta__lead">Подскажем по подключению электрики 8,5 кВт, сжатого воздуха 6 бар и срокам предзаказа (аванс 20%, скидка 3%).</p>
+
+          <form class="lead-form" id="leadForm" novalidate>
+            <div class="lead-form__row">
+              <label class="field">
+                <span>Телефон или Email *</span>
+                <input type="text" id="leadContact" name="contact" required placeholder="+7 (900) 000-00-00 или mail@company.ru" autocomplete="tel">
+              </label>
+              <label class="field">
+                <span>Город или компания</span>
+                <input type="text" id="leadCompany" name="company" placeholder="Например: Кемерово, Мебельная фабрика">
+              </label>
+            </div>
+            <label class="agree-check">
+              <input type="checkbox" id="leadAgree">
+              <span>Согласен на обработку данных для подготовки коммерческого предложения</span>
+            </label>
+            <p class="form-error" id="leadError" hidden></p>
+            <div class="lead-form__actions">
+              <button class="btn btn--primary" type="submit">Получить расчет КП</button>
+              <a class="btn btn--ghost-dark" href="assets/krom-automat-2-0-max-spec.pdf" download>Лист технолога (PDF)</a>
+              <a class="link-subtle-dark" href="spec-sheet.html" target="_blank" rel="noopener">Открыть в браузере ↗</a>
+            </div>
+          </form>
+
+          <div class="form-success" id="leadSuccess" hidden>
+            <strong>Запрос сформирован</strong>
+            <p id="leadSuccessText"></p>
+          </div>
+        </div>
+
+        <aside class="card-bridge" aria-label="Переход в карточку товара">
+          <h3>Уже определились с моделью?</h3>
+          <p>В классической карточке на сайте собраны все 40+ характеристик из ТЗ, масса станка в упаковке 1082 кг, габариты в упаковке 3845 × 1310 × 580 мм для проемов, условия предзаказа (аванс 20%, скидка 3%) и оформление заказа.</p>
+          <div class="card-bridge__actions">
+            <a class="btn btn--light" href="https://krom.devbitrix.atwinta.site/catalog/kromkooblitsovochnye-avtomaticheskie-stanki/product/krom-automat-2-0-max-new-2026-/" target="_blank" rel="noopener">Открыть карточку товара ↗</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/krom-logo-light.svg" alt="KROM" width="110" height="24">
+        <p>© 2012–2026 ИП Кочубей А.А. KROM — зарегистрированный товарный знак.</p>
+      </div>
+
+      <div class="site-footer__contacts">
+        <a href="tel:88005005920">8 (800) 500-59-20</a>
+        <a href="mailto:sales@krom-stanki.ru">sales@krom-stanki.ru</a>
+        <span>650061, г. Кемерово, просп. Шахтеров, 72</span>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://t.me/krom_channel" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/source-icon-tg.svg" alt="">Telegram</a>
+        <a href="https://vk.ru/kromstanki" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/source-icon-vk.svg" alt="">ВКонтакте</a>
+        <a href="https://max.ru/u/f9LHodD0cOLcgFDAX_2QWfLCvdJe-oBNOwjk1dFjTrZonTz63nq2Xrvv0pM" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/source-icon-max.svg" alt="">MAX</a>
+        <a href="https://dzen.ru/kromstanki" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/source-icon-dzen.svg" alt="">Дзен</a>
+        <a href="https://rutube.ru/u/kromstanki/" target="_blank" rel="nofollow noopener noreferrer"><img src="assets/source-icon-rutube.svg" alt="">RUTUBE</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО КП -->
+  <dialog class="kp-modal" id="kpModal" aria-labelledby="kpModalTitle">
+    <div class="kp-modal__box">
+      <button class="kp-modal__close" type="button" id="kpModalClose" aria-label="Закрыть окно">×</button>
+      <h2 id="kpModalTitle">Запрос КП на KROM AUTOMAT 2.0</h2>
+      <p class="kp-modal__lead">Укажите контакт, чтобы инженер прислал расчет под цех, планировку подключения и сроки поставки.</p>
+
+      <div class="kp-modal__preview" id="kpModalPreview" hidden></div>
+
+      <form class="kp-modal__form" id="modalForm" novalidate>
+        <label class="field field--light">
+          <span>Телефон или Email *</span>
+          <input type="text" id="modalContact" name="contact" required placeholder="+7 (900) 000-00-00" autocomplete="tel">
+        </label>
+        <label class="field field--light">
+          <span>Город или задача цеха (необязательно)</span>
+          <input type="text" id="modalNote" name="note" placeholder="Например: кромка 2 мм, 700 м/смену">
+        </label>
+        <label class="agree-check agree-check--light">
+          <input type="checkbox" id="modalAgree">
+          <span>Согласен на обработку данных для подготовки КП</span>
+        </label>
+        <p class="form-error" id="modalError" hidden></p>
+        <button class="btn btn--primary" type="submit">Отправить запрос инженеру</button>
+      </form>
+
+      <div class="modal-success" id="modalSuccess" hidden>
+        <strong>Запрос принят</strong>
+        <p id="modalSuccessText"></p>
+        <button class="btn btn--secondary" type="button" id="modalDoneBtn">Закрыть</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
